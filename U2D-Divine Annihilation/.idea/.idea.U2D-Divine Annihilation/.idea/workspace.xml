@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="" />
+    <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_LoadSceneManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_LoadSceneManager.cs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -107,7 +110,7 @@
       <workItem from="1662671557096" duration="4135000" />
       <workItem from="1662969818025" duration="2151000" />
       <workItem from="1663408552139" duration="6048000" />
-      <workItem from="1663417047910" duration="6999000" />
+      <workItem from="1663417047910" duration="7672000" />
     </task>
     <servers />
   </component>

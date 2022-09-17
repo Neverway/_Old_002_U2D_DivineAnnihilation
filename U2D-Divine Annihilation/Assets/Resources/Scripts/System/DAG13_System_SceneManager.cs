@@ -35,9 +35,17 @@ public class DAG13_System_SceneManager : MonoBehaviour
     //=-----------------=
     private static IEnumerator Load(string _sceneName, float _delayBeforeLoad)
     {
-        PlayerPrefs.SetString("LoadingSceneID", _sceneName);
-        yield return new WaitForSeconds(_delayBeforeLoad);
-        SceneManager.LoadScene("Loading"); // Switch to loading screen  
+        if (_sceneName.ToLower() == "loading")
+        {
+            Debug.LogWarning("Attempted to load the loading screen... What the heck?!");
+            SceneManager.LoadScene(0);
+        }
+        else
+        {
+            PlayerPrefs.SetString("LoadingSceneID", _sceneName);
+            yield return new WaitForSeconds(_delayBeforeLoad);
+            SceneManager.LoadScene("Loading"); // Switch to loading screen  
+        }
     }
     
     
