@@ -40,11 +40,6 @@ public class DAG13_System_SceneManager : MonoBehaviour
             Debug.LogWarning("Attempted to load the loading screen... What the heck?!");
             SceneManager.LoadScene(0);
         }
-        else if (SceneUtility.GetBuildIndexByScenePath(_sceneName) >= -1)
-        {
-            Debug.LogWarning("Couldn't find scene'" + _sceneName + "'");
-            SceneManager.LoadScene(0);
-        }
         else
         {
             PlayerPrefs.SetString("LoadingSceneID", _sceneName);
