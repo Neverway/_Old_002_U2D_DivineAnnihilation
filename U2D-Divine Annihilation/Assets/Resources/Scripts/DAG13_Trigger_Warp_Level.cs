@@ -50,9 +50,9 @@ public class DAG13_Trigger_Warp_Level : MonoBehaviour
 	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
 
 	    // Save the exit position
-	    saveManager.activeSaveFile.savePositionX = exitPosition.x;
-	    saveManager.activeSaveFile.savePositionY = exitPosition.y;
-	    saveManager.LoadingSavedPosition = true;
+	    PlayerPrefs.SetFloat("savePositionX", exitPosition.x);
+	    PlayerPrefs.SetFloat("savePositionY", exitPosition.y);
+	    PlayerPrefs.SetInt("LoadingNewRoom", 1);
 	    
 	    // Transition Fadeout
 	    if (transitionManager != null)

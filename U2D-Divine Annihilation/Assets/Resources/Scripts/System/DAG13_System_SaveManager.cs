@@ -38,7 +38,7 @@ public class DAG13_System_SaveManager : MonoBehaviour
     //=-----------------=
     public DAG13_System_SaveProfile activeSaveFile; // Used for saving and loading to the current file
     public List<DAG13_System_SaveProfile> saveFiles; // Used for displaying file data on the file select screen
-    private NUPTopdownController playerCharacter;
+    private GameObject playerCharacter;
     private NUPInput input;
 
 
@@ -49,26 +49,21 @@ public class DAG13_System_SaveManager : MonoBehaviour
     {
 	    dataPath = Application.persistentDataPath;
 	    input = FindObjectOfType<NUPInput>();
+	    
+	    playerCharacter = GameObject.FindWithTag("Player");             // Attempt to find the palyer through their tag
 
-
-	    StartCoroutine(LoadPlayerPosition());
+	    if (PlayerPrefs.GetInt("LoadingNewRoom") != 1) return;
+	    if (playerCharacter != null)
+	    {
+		    playerCharacter.transform.position = new Vector3(
+			    PlayerPrefs.GetFloat("savePositionX"), 
+			    PlayerPrefs.GetFloat("savePositionY"), 
+			    0);
+	    }
     }
 
     private void Update()
     {
-    }
-
-    private IEnumerator LoadPlayerPosition()
-    {
-	    yield return new WaitForSeconds(1);
-	    // Set player to saved position
-	    if (LoadingSavedPosition)
-	    {
-		    playerCharacter = FindObjectOfType<NUPTopdownController>();
-		    print("Wanting to set position");
-		    playerCharacter.gameObject.transform.position = new Vector3(activeSaveFile.savePositionX, activeSaveFile.savePositionY, 0);
-		    LoadingSavedPosition = false;
-	    }
     }
 
 
@@ -103,7 +98,7 @@ public class DAG13_System_SaveManager : MonoBehaviour
 	    
 	    activeSaveFile.saveScene = "C1S1";
 	    activeSaveFile.saveChapter = "1 - Beginning";
-	    activeSaveFile.savePositionX = -12f;
+	    activeSaveFile.savePositionX = 0f;
 	    activeSaveFile.savePositionY = 0f;
 	    
 	    activeSaveFile.equippedUtility = 0;
@@ -125,6 +120,11 @@ public class DAG13_System_SaveManager : MonoBehaviour
 	    
 	    // Create & Write data to file
 	    SaveFile(_fileIndex);
+	    
+	    // Set level loading parameters
+	    PlayerPrefs.SetFloat("savePositionX", activeSaveFile.savePositionX);
+	    PlayerPrefs.SetFloat("savePositionY", activeSaveFile.savePositionY);
+	    PlayerPrefs.SetInt("LoadingNewRoom", 1);
     }
     
     // Load a file with specified index as activeSaveFile
@@ -134,6 +134,11 @@ public class DAG13_System_SaveManager : MonoBehaviour
 	    var stream = new FileStream(dataPath + "/file" + _fileIndex + ".dasp", FileMode.Open);
 	    activeSaveFile = serializer.Deserialize(stream) as DAG13_System_SaveProfile;
 	    stream.Close();
+	    
+	    // Set level loading parameters
+	    PlayerPrefs.SetFloat("savePositionX", activeSaveFile.savePositionX);
+	    PlayerPrefs.SetFloat("savePositionY", activeSaveFile.savePositionY);
+	    PlayerPrefs.SetInt("LoadingNewRoom", 1);
     }
     
     // Load all existing save files as saveFiles
