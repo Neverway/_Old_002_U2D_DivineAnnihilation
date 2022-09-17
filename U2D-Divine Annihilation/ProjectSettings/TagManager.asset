@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - DA_trigger
+  - DA_collider
+  - DA_collider_ground
+  - DA_collider_airborn
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Tiles
+    uniqueID: 1925170773
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Entity
+    uniqueID: 58790729
+    locked: 0
+  - name: Mask
+    uniqueID: 1034945815
+    locked: 0
+  - name: Triggers
+    uniqueID: 3530615539
+    locked: 0
+  - name: UI
+    uniqueID: 3323285515
+    locked: 0
