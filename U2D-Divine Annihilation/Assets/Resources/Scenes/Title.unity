@@ -1270,7 +1270,7 @@ MonoBehaviour:
   fadeinOnStart: 0
   fadeoutActive: 0
   fadeinActive: 0
-  fadeSpeed: 0.02
+  fadeSpeed: 0.04
   holdTime: 0.1
 --- !u!1 &189700867
 GameObject:

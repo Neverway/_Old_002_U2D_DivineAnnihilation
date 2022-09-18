@@ -29,6 +29,7 @@ public class DAG13_System_MenuManager : MonoBehaviour
     //=-----------------=
     public NUPTopdownController playerCharacter;
     private DAG13_UI_TextboxManager textboxManager;
+    private DAG13_UI_PauseManager pauseManager;
 
 
     //=-----------------=
@@ -37,6 +38,7 @@ public class DAG13_System_MenuManager : MonoBehaviour
     private void Awake()
     {
 	    textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();
+	    pauseManager = FindObjectOfType<DAG13_UI_PauseManager>();
 	    playerCharacter = FindObjectOfType<NUPTopdownController>();
     }
 
@@ -50,7 +52,10 @@ public class DAG13_System_MenuManager : MonoBehaviour
 	    {
 		    UnPauseEntities();
 	    }
+	    
+	    // Continue to look for assigned components
 	    if (!textboxManager) textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();
+	    if (!pauseManager) pauseManager = FindObjectOfType<DAG13_UI_PauseManager>();
 	    if (!playerCharacter) playerCharacter = FindObjectOfType<NUPTopdownController>();
     }
     
@@ -60,9 +65,8 @@ public class DAG13_System_MenuManager : MonoBehaviour
     //=-----------------=
     private bool IsMenuOpen()
     {
-	    if (textboxManager == null) return false;
-	    
-	    if (textboxManager.active)
+	    // Check if any menu is active
+	    if (textboxManager && textboxManager.active || pauseManager && pauseManager.active)
 	    {
 		    return true;
 	    }

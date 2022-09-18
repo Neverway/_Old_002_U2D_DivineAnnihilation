@@ -50,7 +50,7 @@ public class DAG13_UI_TransitionManager : MonoBehaviour
 	    Fadein(fadeSpeed);
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
 	    if (fadeinOnStart)
 	    {
