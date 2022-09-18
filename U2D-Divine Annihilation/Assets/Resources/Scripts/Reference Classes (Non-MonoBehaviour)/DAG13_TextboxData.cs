@@ -1,15 +1,11 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
 //
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// Purpose: Hold the data for a textbox, to be used by the textbox manager
 // Notes: 
 //
 //=============================================================================
 
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -20,6 +16,8 @@ public class DAG13_TextboxData
     // Public variables
     //=-----------------=
     public TextboxLine[] textboxLines;
+    
+    [Tooltip("Fires when the textbox is closed")]
     public UnityEvent onFinishTextbox;
 
 
