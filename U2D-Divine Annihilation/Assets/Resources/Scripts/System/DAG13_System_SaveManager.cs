@@ -1,14 +1,11 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
-// Notes: 
+// 
+// Purpose: Manage saving, loading, deleting, and storing data for a save file
+// Applied to: The root of the SystemManager
+// Notes: This script still needs to be cleaned up!
 //
 //=============================================================================
 
-using System;
-using System.Collections;
 using System.Collections.Generic;
 using System.Xml.Serialization;
 using System.IO;
@@ -21,8 +18,7 @@ public class DAG13_System_SaveManager : MonoBehaviour
     // Public variables
     //=-----------------=
     [ReadOnly]
-    [Range(0, 3)]
-    public int currentFile;
+    [Range(0, 3)] public int currentFile;
 
     public bool LoadingSavedPosition;
 
@@ -36,8 +32,8 @@ public class DAG13_System_SaveManager : MonoBehaviour
     //=-----------------=
     // Reference variables
     //=-----------------=
-    public DAG13_System_SaveProfile activeSaveFile; // Used for saving and loading to the current file
-    public List<DAG13_System_SaveProfile> saveFiles; // Used for displaying file data on the file select screen
+    public DAG13_SaveProfile activeSaveFile; // Used for saving and loading to the current file
+    public List<DAG13_SaveProfile> saveFiles; // Used for displaying file data on the file select screen
     private GameObject playerCharacter;
     private NUPInput input;
 
@@ -71,11 +67,11 @@ public class DAG13_System_SaveManager : MonoBehaviour
     // Internal Functions
     //=-----------------=
     // Return a loaded file as type of DAG13_System_SaveProfile (used for LoadAllFiles function)
-    private DAG13_System_SaveProfile LoadAndReturnFile(int _fileIndex)
+    private DAG13_SaveProfile LoadAndReturnFile(int _fileIndex)
     {
-	    var serializer = new XmlSerializer(typeof(DAG13_System_SaveProfile));
+	    var serializer = new XmlSerializer(typeof(DAG13_SaveProfile));
 	    var stream = new FileStream(dataPath + "/file" + _fileIndex + ".dasp", FileMode.Open);
-	    DAG13_System_SaveProfile file = serializer.Deserialize(stream) as DAG13_System_SaveProfile;
+	    DAG13_SaveProfile file = serializer.Deserialize(stream) as DAG13_SaveProfile;
 	    stream.Close();
 	    return file;
     }
@@ -130,9 +126,9 @@ public class DAG13_System_SaveManager : MonoBehaviour
     // Load a file with specified index as activeSaveFile
     public void LoadFile(int _fileIndex)
     {
-	    var serializer = new XmlSerializer(typeof(DAG13_System_SaveProfile));
+	    var serializer = new XmlSerializer(typeof(DAG13_SaveProfile));
 	    var stream = new FileStream(dataPath + "/file" + _fileIndex + ".dasp", FileMode.Open);
-	    activeSaveFile = serializer.Deserialize(stream) as DAG13_System_SaveProfile;
+	    activeSaveFile = serializer.Deserialize(stream) as DAG13_SaveProfile;
 	    stream.Close();
 	    
 	    // Set level loading parameters
@@ -151,7 +147,7 @@ public class DAG13_System_SaveManager : MonoBehaviour
 		    var saveFile = dataPath + "/file" + i + ".dasp";
 		    if (!File.Exists(saveFile))
 		    { 
-			    saveFiles.Add(new DAG13_System_SaveProfile());
+			    saveFiles.Add(new DAG13_SaveProfile());
 		    }
 		    else
 		    {
@@ -163,7 +159,7 @@ public class DAG13_System_SaveManager : MonoBehaviour
     // Write the information from activeSaveFile to the file with specified index
     public void SaveFile(int _fileIndex)
     {
-	    var serializer = new XmlSerializer(typeof(DAG13_System_SaveProfile));
+	    var serializer = new XmlSerializer(typeof(DAG13_SaveProfile));
 	    var stream = new FileStream(dataPath + "/file" + _fileIndex + ".dasp", FileMode.Create);
 	    serializer.Serialize(stream, activeSaveFile);
 	    stream.Close();

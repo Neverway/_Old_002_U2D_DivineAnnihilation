@@ -1,6 +1,6 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: Hold the data for a textbox, to be used by the textbox manager
+// [G13]
+// Purpose: Hold the data for a textbox, to be used by the TextboxManager
 // Notes: 
 //
 //=============================================================================
@@ -19,26 +19,6 @@ public class DAG13_TextboxData
     
     [Tooltip("Fires when the textbox is closed")]
     public UnityEvent onFinishTextbox;
-
-
-    //=-----------------=
-    // Private variables
-    //=-----------------=
-
-
-    //=-----------------=
-    // Reference variables
-    //=-----------------=
-
-
-    //=-----------------=
-    // Mono Functions
-    //=-----------------=
-    
-    
-    //=-----------------=
-    // Internal Functions
-    //=-----------------=
     
     
     //=-----------------=

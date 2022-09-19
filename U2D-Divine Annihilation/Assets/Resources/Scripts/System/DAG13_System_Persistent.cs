@@ -1,8 +1,7 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: Keep the system manager from being destroyed when changing scenes
-// Applied to: The system manager
-// Editor script: 
+// [G13]
+// Purpose: Keep the SystemManager from being destroyed when changing scenes
+// Applied to: The root of the SystemManager
 // Notes: 
 //
 //=============================================================================
@@ -11,16 +10,16 @@ using UnityEngine;
 
 public class DAG13_System_Persistent : MonoBehaviour
 {
-    //=-----------------=
-    // Public variables
-    //=-----------------=
+	//=-----------------=
+	// Public variables
+	//=-----------------=
 
 
-    //=-----------------=
-    // Private variables
-    //=-----------------=
-
-
+	//=-----------------=
+	// Private variables
+	//=-----------------=
+	
+	
     //=-----------------=
     // Reference variables
     //=-----------------=
@@ -45,8 +44,8 @@ public class DAG13_System_Persistent : MonoBehaviour
     //=-----------------=
     // Internal Functions
     //=-----------------=
-    
-    
+
+
     //=-----------------=
     // External Functions
     //=-----------------=

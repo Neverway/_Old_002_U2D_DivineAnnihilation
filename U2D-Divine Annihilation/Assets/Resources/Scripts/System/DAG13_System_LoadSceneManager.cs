@@ -1,14 +1,12 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: Display a loading bar until a target scene is loaded
+// [G13]
+// Purpose: Display loading bar progress until a target scene is fully loaded
 // Applied to: Local system manager object on the loading screen scene
-// Editor script: 
-// Notes: The target "LoadingSceneID" is set by FUR_System_LoadScene
+// Notes: The target "LoadingSceneID" is set by DAG13_System_SceneManager
 //
 //=============================================================================
 
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -45,6 +43,7 @@ public class DAG13_System_LoadSceneManager : MonoBehaviour
 	    // Create an async operation (Will automatically switch to target scene once it's finished loading)
 	    AsyncOperation gameLevel = SceneManager.LoadSceneAsync(PlayerPrefs.GetString("LoadingSceneID"));
 	    
+	    // While it's still loading
 	    while (gameLevel.progress < 1)
 	    {
 		    // Set loading bar to reflect async progress

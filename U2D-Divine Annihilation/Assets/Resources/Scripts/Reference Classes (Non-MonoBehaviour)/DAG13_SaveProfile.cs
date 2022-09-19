@@ -1,8 +1,6 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Hold the data for a save profile, to be used by the SaveManager
 // Notes: 
 //
 //=============================================================================
@@ -10,7 +8,7 @@
 using System;
 
 [Serializable]
-public class DAG13_System_SaveProfile
+public class DAG13_SaveProfile
 {
     // Character data
     public string profileName = "";

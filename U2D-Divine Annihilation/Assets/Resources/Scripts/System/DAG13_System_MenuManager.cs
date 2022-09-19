@@ -1,14 +1,11 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Pause all entities & keep other menus from being opened when a menu is open
+// Applied to: The root of the SystemManager
 // Notes: 
 //
 //=============================================================================
 
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class DAG13_System_MenuManager : MonoBehaviour
@@ -21,15 +18,15 @@ public class DAG13_System_MenuManager : MonoBehaviour
     //=-----------------=
     // Private variables
     //=-----------------=
-    public bool entitiesPaused;
+    public bool entitiesPaused; // Entities reference this to see if they can move
 
 
     //=-----------------=
     // Reference variables
     //=-----------------=
-    public NUPTopdownController playerCharacter;
-    private DAG13_UI_TextboxManager textboxManager;
-    private DAG13_UI_PauseManager pauseManager;
+    private NUPTopdownController playerCharacter; // Player reference for stopping movement when entities are paused
+    private DAG13_UI_TextboxManager textboxManager; // Textbox reference for checking if it's open
+    private DAG13_UI_PauseManager pauseManager; // Pause menu reference for checking if it's open
 
 
     //=-----------------=
@@ -44,16 +41,11 @@ public class DAG13_System_MenuManager : MonoBehaviour
 
     private void Update()
     {
-	    if (IsMenuOpen())
-	    {
-		    PauseEntities();
-	    }
-	    else
-	    {
-		    UnPauseEntities();
-	    }
+	    // Set entitiesPaused = IsMenuOpen
+	    if (IsMenuOpen()) PauseEntities();
+	    else UnPauseEntities();
 	    
-	    // Continue to look for assigned components
+	    // Continue to look for unassigned components
 	    if (!textboxManager) textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();
 	    if (!pauseManager) pauseManager = FindObjectOfType<DAG13_UI_PauseManager>();
 	    if (!playerCharacter) playerCharacter = FindObjectOfType<NUPTopdownController>();
@@ -65,15 +57,8 @@ public class DAG13_System_MenuManager : MonoBehaviour
     //=-----------------=
     private bool IsMenuOpen()
     {
-	    // Check if any menu is active
-	    if (textboxManager && textboxManager.active || pauseManager && pauseManager.active)
-	    {
-		    return true;
-	    }
-	    else
-	    {
-		    return false;
-	    }
+	    // Check if any menu is active (first half checks if the menu exists, second half checks if it's open)
+	    return textboxManager && textboxManager.active || pauseManager && pauseManager.active;
     }
 
     private void PauseEntities()

@@ -4,6 +4,12 @@
     <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_TextboxData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_TextboxData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_LoadSceneManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_LoadSceneManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_MenuManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_MenuManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_Persistent.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_Persistent.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SaveManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SaveManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SaveProfile.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_SaveProfile.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SceneManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SceneManager.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,7 +118,8 @@
       <workItem from="1663408552139" duration="6048000" />
       <workItem from="1663417047910" duration="9867000" />
       <workItem from="1663461644333" duration="1352000" />
-      <workItem from="1663527615511" duration="6733000" />
+      <workItem from="1663527615511" duration="9477000" />
+      <workItem from="1663556715053" duration="1861000" />
     </task>
     <servers />
   </component>
