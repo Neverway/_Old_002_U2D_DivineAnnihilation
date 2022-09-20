@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 5044967898798692371}
   - component: {fileID: 5044967898798692370}
   - component: {fileID: 5044967898798692584}
+  - component: {fileID: 3226062852709234835}
   m_Layer: 0
   m_Name: SystemManager
   m_TagString: Untagged
@@ -267,6 +268,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   currentFile: 0
+  LoadingSavedPosition: 0
   activeSaveFile:
     profileName: 
     health: 0
@@ -303,8 +305,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46e6d65756d3008d2bb4b14761137fdf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneID: 
-  delayBeforeLoad: 0
 --- !u!114 &5044967898798692584
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,5 +315,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 053f85041af50957a92139d4f808fc89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  entitiesPaused: 0
+--- !u!114 &3226062852709234835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5044967898798692369}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 008616efc64d9c9419577b931de1432f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 

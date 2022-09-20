@@ -20,28 +20,38 @@ public class DAG13_Menu_Control_Text : MonoBehaviour
     // Public variables
     //=-----------------=
     [Header("Colors")]
+    [Tooltip("The color of the sprite when it's selected")]
     [SerializeField] private Color selectedColor = new Color(1,1,1,1);
+    [Tooltip("The color of the sprite when it's not selected")]
     [SerializeField] private Color unselectedColor = new Color(0.25f,0.25f,0.25f,1);
     
     [Header("Options")]
+    [Tooltip("If true, when reaching the end of the list, wrap back around to the other side")]
     [SerializeField] private bool wrapAroundScrolling;
+    [Tooltip("If true, the left and right keys are used to navigate the menu instead of the up and down keys")]
     [SerializeField] private bool horizontalScrolling;
-    [SerializeField] private bool usingTextMeshPro;
+    [Tooltip("If true, looks for the TMP pro component on the textOptions instead of the standard text component")]
+    [SerializeField] private bool usingTextMeshPro = true;
+    [Tooltip("The selectable options that will be scrolled through")]
     [SerializeField] private TextOptions[] textOption;
+    [Tooltip("Executes when the back key is pressed and the menu is active")]
     [SerializeField] private UnityEvent onBack;
     
     [Header("Sound Effects")]
+    [Tooltip("The sound that's played when scrolling through the menu")]
     [SerializeField] private AudioSource scroll;
+    [Tooltip("The sound that's played when selecting an enabled menu option")]
     [SerializeField] private AudioSource selectSuccess;
+    [Tooltip("The sound that's played when selecting a disabled menu option")]
     [SerializeField] private AudioSource selectDenied;
 
 
     //=-----------------=
     // Private variables
     //=-----------------=
-    private int scrollIndex;
-    private int indexLimit;
-    private bool acceptingInput = true;
+    private int scrollIndex; // The current position in the menu
+    private int indexLimit; // The length of the menu array
+    private bool acceptingInput = true; // Used for the keypress delay (Holding the button scrolls down, waits, & repeats)
 
 
     //=-----------------=
@@ -180,6 +190,7 @@ public class DAG13_Menu_Control_Text : MonoBehaviour
 	    }
     }
 
+    // Play sound effects for different menu actions
     private void PlayAudio(string audioSource)
     {
 	    switch (audioSource)

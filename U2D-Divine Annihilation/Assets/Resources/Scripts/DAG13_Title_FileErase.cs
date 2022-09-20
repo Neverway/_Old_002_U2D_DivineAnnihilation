@@ -1,15 +1,12 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
 //
-// Purpose: 
+// Purpose: Handel the confirm or cancel options when deleting a file on the title screen
 // Applied to: 
 // Editor script: 
 // Notes: 
 //
 //=============================================================================
 
-using System;
-using System.Collections;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
@@ -42,6 +39,7 @@ public class DAG13_Title_FileErase : MonoBehaviour
 
     private void Update()
     {
+	    // Update the text to show which file it's asking to delete
 	    selectedFileTitle.text = "_File " + saveManager.currentFile + "_";
     }
     
@@ -56,6 +54,7 @@ public class DAG13_Title_FileErase : MonoBehaviour
     //=-----------------=
     public void EraseCurrentFile()
     {
+	    // Confirm deletion of the file
 	    saveManager.DeleteFile(saveManager.currentFile);
     }
 }
