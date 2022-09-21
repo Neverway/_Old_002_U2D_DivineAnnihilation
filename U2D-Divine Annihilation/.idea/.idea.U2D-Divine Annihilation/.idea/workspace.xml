@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="" />
+    <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scenes/Title.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scenes/Title.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileErase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileErase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileOptions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileOptions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileSelect.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileSelect.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Interact.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Interact.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Level.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Level.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Room.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Room.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_PauseManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_PauseManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TextboxManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TextboxManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,10 +25,15 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Menu_Control_Sprites.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileErase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileInitialize.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileOptions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileSelect.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Interact.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Level.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Room.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_PauseManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TextboxManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../006_FOUR/U3D - Fadeout Underground/Assets/Resources/Scripts/G2/FUR_System_LoadScene.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -48,7 +65,7 @@
 }</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="UnitTests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$USER_HOME$/Unity/Hub/Editor/2020.3.22f1/Editor/Unity" />
+      <option name="EXE_PATH" value="$USER_HOME$/Unity/Hub/Editor/2020.3.39f1/Editor/Unity" />
       <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath &quot;$PROJECT_DIR$&quot; -testResults Logs/results.xml -testPlatform EditMode -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -113,7 +130,8 @@
       <workItem from="1663568088620" duration="619000" />
       <workItem from="1663628644121" duration="5660000" />
       <workItem from="1663664683965" duration="2127000" />
-      <workItem from="1663719684019" duration="1478000" />
+      <workItem from="1663719684019" duration="1489000" />
+      <workItem from="1663730508027" duration="1703000" />
     </task>
     <servers />
   </component>

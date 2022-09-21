@@ -1,8 +1,7 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Allow external functions for fading to and from black
+// Applied to: The root of the Fade Transition object
 // Notes: 
 //
 //=============================================================================
@@ -16,18 +15,18 @@ public class DAG13_UI_TransitionManager : MonoBehaviour
     //=-----------------=
     // Public variables
     //=-----------------=
+    [Tooltip("Used for making the screen fade from black when the scene loads (Should always be true on overworld scenes)")]
     [SerializeField] private bool fadeinOnStart;
 
 
     //=-----------------=
     // Private variables
     //=-----------------=
+    private bool fadeoutActive;
+    private bool fadeinActive;
     
-    public bool fadeoutActive;
-    public bool fadeinActive;
-    
-    public float fadeSpeed; // The value to add or subtract from the alpha on each loop
-    public float holdTime; // How long in seconds to wait before fading back from black in FadeTransition()
+    private float fadeSpeed; // The value to add or subtract from the alpha on each loop
+    private float holdTime; // How long in seconds to wait before fading back from black in FadeTransition()
 
 
     //=-----------------=
@@ -52,13 +51,15 @@ public class DAG13_UI_TransitionManager : MonoBehaviour
 
     private void FixedUpdate()
     {
+	    // Fadein when scene loads
 	    if (fadeinOnStart)
 	    {
 		    blackoutImage.color = new Color(0, 0, 0, 1);
 		    Fadein(fadeSpeed);
 		    fadeinOnStart = false;
 	    }
-
+	    
+	    // Fadeout
 	    if (fadeoutActive)
 	    {
 		    var imageColor = blackoutImage.color;
@@ -74,7 +75,8 @@ public class DAG13_UI_TransitionManager : MonoBehaviour
 				    break;
 		    }
 	    }
-
+	    
+		// Fadein
 	    if (fadeinActive)
 	    {
 		    var imageColor = blackoutImage.color;

@@ -6990,7 +6990,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64fb90c32f6ec59de81ff7c97c233ed6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nameSelectionScreen: {fileID: 307277593}
   fileOptionsScreen: {fileID: 382598809}
 --- !u!114 &963802159
 MonoBehaviour:

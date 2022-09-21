@@ -1,8 +1,7 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
+// [G13]
 // Purpose: Show a textbox when interacting and inside of the trigger
-// Applied to: A interaction trigger
-// Editor script: 
+// Applied to: The root of an interaction trigger
 // Notes: 
 //		Text Markups
 //		Color:     <color=#ffffff)> or <color="blue">

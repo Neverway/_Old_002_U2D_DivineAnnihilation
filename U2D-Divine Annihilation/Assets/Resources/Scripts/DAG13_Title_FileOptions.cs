@@ -1,14 +1,11 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Handel the continue option on the file select screen
+// Applied to: The root of the File Options object on the title scene
 // Notes: 
 //
 //=============================================================================
 
-using System.Collections;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
@@ -29,7 +26,7 @@ public class DAG13_Title_FileOptions : MonoBehaviour
     //=-----------------=
     private DAG13_System_SaveManager saveManager;
     private DAG13_System_SceneManager sceneManager;
-    [SerializeField] private TMP_Text selectedFileTitle;
+    [SerializeField] private TMP_Text selectedFileTitle; // The component to show the currently selected file
 
 
     //=-----------------=
@@ -43,6 +40,7 @@ public class DAG13_Title_FileOptions : MonoBehaviour
 
     private void Update()
     {
+	    // Update the text component to show which file is selected
 	    selectedFileTitle.text = "_File " + saveManager.currentFile + "_";
     }
     
@@ -57,10 +55,10 @@ public class DAG13_Title_FileOptions : MonoBehaviour
     //=-----------------=
     public void ContinueGame()
     {
-	    // Create the file
+	    // Load the currently selected file
 	    saveManager.LoadFile(saveManager.currentFile);
 	    
-	    // Load saved scene
+	    // Load the files saved scene
 	    sceneManager.LoadScene(saveManager.activeSaveFile.saveScene, 0f);
     }
 }

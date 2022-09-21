@@ -1,7 +1,7 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
 // [G13]
-// Purpose: Handel the confirm or cancel options when deleting a file on the title screen
-// Applied to: 
+// Purpose: Handel the confirm deletion option on the file select screen
+// Applied to: The root of the File Erase object on the title scene
 // Notes: 
 //
 //=============================================================================

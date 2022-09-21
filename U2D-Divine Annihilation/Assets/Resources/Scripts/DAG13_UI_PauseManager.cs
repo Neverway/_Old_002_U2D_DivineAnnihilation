@@ -1,14 +1,11 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Handel the pause menu functionality
+// Applied to: The root of the Pause object in an overworld scene
 // Notes: 
 //
 //=============================================================================
 
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class DAG13_UI_PauseManager : MonoBehaviour
@@ -44,13 +41,17 @@ public class DAG13_UI_PauseManager : MonoBehaviour
 
     private void Update()
     {
+	    // Open the pause screen
 	    if (input.GetKeyDown("Start") && !active && !menuManager.entitiesPaused)
 	    {
-		    // Open menu
+		    // Open the pause screen
 		    gameObject.transform.GetChild(0).gameObject.SetActive(true);
+		    // Reset the menu scrolling position
 		    gameObject.transform.GetChild(0).gameObject.GetComponent<DAG13_Menu_Control_Text>().ResetScrollIndex();
+		    // Set the menu's state to active so the MenuManager pauses the game
 		    active = true;
 	    }
+	    // Close the pause screen
 	    else if (input.GetKeyDown("Start") && active || input.GetKeyDown("Action") && active)
 	    {
 		    CloseMenu();
@@ -68,12 +69,15 @@ public class DAG13_UI_PauseManager : MonoBehaviour
     //=-----------------=
     public void CloseMenu()
     {
+	    // Close the pause screen
 	    gameObject.transform.GetChild(0).gameObject.SetActive(false);
+	    // Set the menu's state to inactive so the MenuManager unpaused the game
 	    active = false;
     }
 
     public void QuitToTitle()
     {
+	    // Exit to the title screen
 	    sceneManager.LoadScene("Title", 0);
     }
 }

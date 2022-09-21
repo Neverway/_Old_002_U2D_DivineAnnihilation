@@ -1,21 +1,22 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Fade to black and load the player to a specified scene and position
+// Applied to: The root of a level warp trigger
 // Notes: 
 //
 //=============================================================================
 
-using System.Collections;
 using UnityEngine;
 
+[RequireComponent(typeof(Collider2D))]
 public class DAG13_Trigger_Warp_Level : MonoBehaviour
 {
     //=-----------------=
     // Public variables
     //=-----------------=
+    [Tooltip("The X & Y position the player will be at in the next level")]
     [SerializeField] private Vector2 exitPosition;
+    [Tooltip("The string ID of the scene that will be loaded")]
     [SerializeField] private string sceneID;
 
 
@@ -47,7 +48,7 @@ public class DAG13_Trigger_Warp_Level : MonoBehaviour
 	    if (!other.CompareTag("Player")) return;
 	    
 	    // Find this bastard again in case it failed to find it the first time
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    if (!sceneManager) sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
 
 	    // Save the exit position
 	    PlayerPrefs.SetFloat("savePositionX", exitPosition.x);

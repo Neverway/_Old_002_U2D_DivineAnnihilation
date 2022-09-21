@@ -1,19 +1,13 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Handel selecting a file slot (create a new file or give file options for the existing file)
+// Applied to: The root of the File Select object on the title scene
 // Notes: 
 //
 //=============================================================================
 
-using System;
-using System.Collections;
-using System.Collections.Generic;
 using System.IO;
-using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class DAG13_Title_FileSelect : MonoBehaviour
 {
@@ -25,7 +19,7 @@ public class DAG13_Title_FileSelect : MonoBehaviour
     //=-----------------=
     // Private variables
     //=-----------------=
-    private string dataPath;
+    private string dataPath; // The persistent data path to the save files
 
 
     //=-----------------=
@@ -33,7 +27,6 @@ public class DAG13_Title_FileSelect : MonoBehaviour
     //=-----------------=
     private DAG13_System_SaveManager saveManager;
     private DAG13_System_SceneManager sceneManager;
-    [SerializeField] private GameObject nameSelectionScreen;
     [SerializeField] private GameObject fileOptionsScreen;
 
 
@@ -65,12 +58,6 @@ public class DAG13_Title_FileSelect : MonoBehaviour
 		    saveManager.currentFile = _fileIndex;
 		    // Create the file
 		    saveManager.CreateNewFile(_fileIndex);
-		    
-		    // Show the name selection screen
-		    //nameSelectionScreen.SetActive(true);
-		    // Hide the file select screen
-		    //gameObject.SetActive(false);
-		    
 		    // Load default scene
 		    sceneManager.LoadScene(saveManager.activeSaveFile.saveScene, 0f);
 	    }

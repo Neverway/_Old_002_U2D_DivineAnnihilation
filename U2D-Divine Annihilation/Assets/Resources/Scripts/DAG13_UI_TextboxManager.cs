@@ -1,18 +1,14 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// [G13]
+// Purpose: Handel displaying & printing text and images to the textbox
+// Applied to: The root of the Textbox object in an overworld scene
 // Notes: 
 //
 //=============================================================================
 
-using System;
 using System.Collections;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.Events;
 using UnityEngine.UI;
 
 public class DAG13_UI_TextboxManager : MonoBehaviour
