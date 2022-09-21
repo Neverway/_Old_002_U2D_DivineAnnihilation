@@ -5980,11 +5980,11 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
-  far clip plane: 100
+  near clip plane: 0.1
+  far clip plane: 5000
   field of view: 70
   orthographic: 0
-  orthographic size: 7
+  orthographic size: 10
   m_Depth: 100
   m_CullingMask:
     serializedVersion: 2
@@ -6031,12 +6031,8 @@ MonoBehaviour:
     pathColor: {r: 0, g: 1, b: 0, a: 1}
     inactivePathColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
     width: 0.2
-  m_Looped: 1
-  m_Waypoints:
-  - position: {x: 0, y: 0, z: -5}
-    roll: 0
-  - position: {x: 0, y: 0, z: 5}
-    roll: 0
+  m_Looped: 0
+  m_Waypoints: []
 --- !u!114 &963194230
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6052,11 +6048,11 @@ MonoBehaviour:
   m_ShowDebugText: 0
   m_ShowCameraFrustum: 1
   m_IgnoreTimeScale: 0
-  m_WorldUpOverride: {fileID: 963194228}
+  m_WorldUpOverride: {fileID: 0}
   m_UpdateMethod: 2
   m_BlendUpdateMethod: 1
   m_DefaultBlend:
-    m_Style: 0
+    m_Style: 1
     m_Time: 2
     m_CustomCurve:
       serializedVersion: 2
@@ -9608,8 +9604,8 @@ MonoBehaviour:
   fadeinOnStart: 1
   fadeoutActive: 0
   fadeinActive: 0
-  fadeSpeed: 0.04
-  holdTime: 1
+  fadeSpeed: 0.05
+  holdTime: 0.75
 --- !u!1 &1770627435
 GameObject:
   m_ObjectHideFlags: 0
@@ -12628,12 +12624,8 @@ MonoBehaviour:
     pathColor: {r: 0, g: 1, b: 0, a: 1}
     inactivePathColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
     width: 0.2
-  m_Looped: 1
-  m_Waypoints:
-  - position: {x: 0, y: 0, z: -5}
-    roll: 0
-  - position: {x: 0, y: 0, z: 5}
-    roll: 0
+  m_Looped: 0
+  m_Waypoints: []
 --- !u!114 &2135288374
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12656,9 +12648,9 @@ MonoBehaviour:
   m_Follow: {fileID: 680952025}
   m_Lens:
     FieldOfView: 70
-    OrthographicSize: 7
-    NearClipPlane: 0.3
-    FarClipPlane: 100
+    OrthographicSize: 10
+    NearClipPlane: 0.1
+    FarClipPlane: 5000
     Dutch: 0
     LensShift: {x: 0, y: 0}
   m_Transitions:

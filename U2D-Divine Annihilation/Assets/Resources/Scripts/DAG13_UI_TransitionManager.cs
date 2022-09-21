@@ -22,11 +22,11 @@ public class DAG13_UI_TransitionManager : MonoBehaviour
     //=-----------------=
     // Private variables
     //=-----------------=
-    private bool fadeoutActive;
-    private bool fadeinActive;
+    public bool fadeoutActive;
+    public bool fadeinActive;
     
-    private float fadeSpeed; // The value to add or subtract from the alpha on each loop
-    private float holdTime; // How long in seconds to wait before fading back from black in FadeTransition()
+    public float fadeSpeed = 0.05f; // The value to add or subtract from the alpha on each loop
+    public float holdTime = 0.75f; // How long in seconds to wait before fading back from black in FadeTransition()
 
 
     //=-----------------=

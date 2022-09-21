@@ -13,6 +13,7 @@ public class DAG13_System_MenuManager : MonoBehaviour
     //=-----------------=
     // Public variables
     //=-----------------=
+    public bool externalPause; // Used by the Player Health script to pause entities on death 
 
 
     //=-----------------=
@@ -58,7 +59,7 @@ public class DAG13_System_MenuManager : MonoBehaviour
     private bool IsMenuOpen()
     {
 	    // Check if any menu is active (first half checks if the menu exists, second half checks if it's open)
-	    return textboxManager && textboxManager.active || pauseManager && pauseManager.active;
+	    return textboxManager && textboxManager.active || pauseManager && pauseManager.active || externalPause;
     }
 
     private void PauseEntities()
