@@ -132,10 +132,15 @@ public class NUP_DevConsole : MonoBehaviour
 			    loadScene(firstParameter);
 			    return;
 		    }
+		    case "gamecommands":
+		    {
+			    gameCommands();
+			    return;
+		    }
 		    
 		    // GAME SPECIFIC COMMANDS
 		    //=----------------------=
-		    case "AddHealth":
+		    case "addhealth":
 		    {
 			    AddHealth(firstParameter);
 			    return;
@@ -278,11 +283,15 @@ public class NUP_DevConsole : MonoBehaviour
 	    ConsolePrint("AddHealth <float> - Add health to the player character (value can also be negative)");
 	    ConsolePrint("");
     }
+    
     private void AddHealth(string _health)
     {
 	    if (!playerHealth) { ConsolePrint("WAR: Player Health could not be located! Is the player character present in this scene?", new Color(1, 0.5f, 0, 1));  return; }
-	    if (float.TryParse(_health, out var n)) { ConsolePrint("ERR: "+_health+" is not a float", new Color(1, 0, 0, 1)); return; }
+	    var value = float.TryParse(_health, out var n);
+	    if (!value) { ConsolePrint("ERR: "+_health+" is not a float", new Color(1, 0, 0, 1)); return; }
+	    if (_health == "") { ConsolePrint("ERR: The parameter for <float> cannot be left blank", new Color(1, 0, 0, 1)); return; }
 	    playerHealth.AddHealth(float.Parse(_health));
+	    ConsolePrint("Current health: " + playerHealth.GetCurrentHealth());
     }
     
     

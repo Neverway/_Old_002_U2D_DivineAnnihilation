@@ -9,6 +9,7 @@
 
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Collections;
 using UnityEngine;
 
 public class DAG13_Player_Health : MonoBehaviour
@@ -21,7 +22,7 @@ public class DAG13_Player_Health : MonoBehaviour
     //=-----------------=
     // Private Variables
     //=-----------------=
-    private float currentHealth;
+    [ReadOnly] [SerializeField] private float currentHealth;
 
     //=-----------------=
     // Reference Variables
@@ -73,6 +74,10 @@ public class DAG13_Player_Health : MonoBehaviour
 	    {
 		    currentHealth += _amount;
 	    }
+    }
+    public float GetCurrentHealth()
+    {
+	    return currentHealth;
     }
 }
 
