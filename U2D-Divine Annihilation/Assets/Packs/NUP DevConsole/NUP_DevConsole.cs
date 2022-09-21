@@ -8,12 +8,9 @@
 //=============================================================================
 
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-using UnityEngine.UIElements;
 
 public class NUP_DevConsole : MonoBehaviour
 {
@@ -33,12 +30,16 @@ public class NUP_DevConsole : MonoBehaviour
     private bool showCollidersEnabled;
     private bool showTriggersEnabled;
     private bool consoleOpen;
-    private DAG13_System_SceneManager sceneManager;
 
 
     //=-----------------=
     // Reference variables
     //=-----------------=
+    private DAG13_System_SceneManager sceneManager;
+    
+    // GAME SPECIFIC REFERENCES
+    //=----------------------=
+    private DAG13_Player_Health playerHealth;
 
 
     //=-----------------=
@@ -47,6 +48,10 @@ public class NUP_DevConsole : MonoBehaviour
     private void Start()
     {
 	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+
+	    // GAME SPECIFIC REFERENCES
+	    //=----------------------=
+	    playerHealth = FindObjectOfType<DAG13_Player_Health>();
     }
 
     private void Update()
@@ -127,6 +132,15 @@ public class NUP_DevConsole : MonoBehaviour
 			    loadScene(firstParameter);
 			    return;
 		    }
+		    
+		    // GAME SPECIFIC COMMANDS
+		    //=----------------------=
+		    case "AddHealth":
+		    {
+			    AddHealth(firstParameter);
+			    return;
+		    }
+		    
 		    default:
 		    {
 			    ConsolePrint("ERR: Unknown command '" + firstWord + "' try using 'help' to list valid commands", new Color(1, 0, 0, 1));
@@ -146,6 +160,7 @@ public class NUP_DevConsole : MonoBehaviour
 	    ConsolePrint("scenes - list loadable scenes by name");
 	    ConsolePrint("loadScene <scene> - load a scene by name");
 	    ConsolePrint("clear - clear the developer console");
+	    ConsolePrint("gameCommands - show commands specific to this game project");
 	    ConsolePrint("");
     }
     
@@ -251,6 +266,23 @@ public class NUP_DevConsole : MonoBehaviour
 	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
 	    if (!sceneManager) { ConsolePrint("ERR: Scene manager could not be located", new Color(1, 0, 0, 1)); return; }
 	    sceneManager.LoadScene(_sceneName, 0f);
+    }
+    
+    // GAME SPECIFIC COMMANDS
+    //=----------------------=
+    private void gameCommands()
+    {
+	    ConsolePrint("");
+	    ConsolePrint("Game Commands");
+	    ConsolePrint("----------------");
+	    ConsolePrint("AddHealth <float> - Add health to the player character (value can also be negative)");
+	    ConsolePrint("");
+    }
+    private void AddHealth(string _health)
+    {
+	    if (!playerHealth) { ConsolePrint("WAR: Player Health could not be located! Is the player character present in this scene?", new Color(1, 0.5f, 0, 1));  return; }
+	    if (float.TryParse(_health, out var n)) { ConsolePrint("ERR: "+_health+" is not a float", new Color(1, 0, 0, 1)); return; }
+	    playerHealth.AddHealth(float.Parse(_health));
     }
     
     

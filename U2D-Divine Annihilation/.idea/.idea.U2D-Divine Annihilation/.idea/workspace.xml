@@ -3,9 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scenes/C1S1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scenes/C1S1.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_MenuManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_MenuManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/NUP_DevConsole.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/NUP_DevConsole.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -127,7 +125,7 @@
       <workItem from="1663719684019" duration="1489000" />
       <workItem from="1663730508027" duration="2301000" />
       <workItem from="1663743777650" duration="2709000" />
-      <workItem from="1663751587520" duration="321000" />
+      <workItem from="1663751587520" duration="1575000" />
     </task>
     <servers />
   </component>
