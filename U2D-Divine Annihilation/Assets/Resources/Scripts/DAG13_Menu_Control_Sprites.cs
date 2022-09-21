@@ -164,7 +164,7 @@ public class DAG13_Menu_Control_Sprites : MonoBehaviour
 	    if (input.GetKeyDown("Interact"))
 	    {
 		    PlayAudio("Select"); 
-		    spriteOptions[scrollIndex].onSelected.Invoke();
+		    if (spriteOptions[scrollIndex].selectable) spriteOptions[scrollIndex].onSelected.Invoke();
 	    }
 	    else if (input.GetKeyDown("Action"))
 	    {
@@ -201,11 +201,17 @@ public class DAG13_Menu_Control_Sprites : MonoBehaviour
     [Serializable]
     public class SpriteOptions
     {
+	    [Tooltip("The sprite to display normally")]
 	    public Sprite spriteNormal;
+	    [Tooltip("The sprite to switch to when it's index is selected (use the same sprite as above if you just want to use shading to indicate selection)")]
 	    public Sprite spriteSelected;
+	    [Tooltip("If true, the select success sound will play and onSelected will be executed")]
 	    public bool selectable = true;
+	    [Tooltip("The target that the sprite and color will be applied to (must have an image component)")]
 	    public GameObject spriteObject;
+	    [Tooltip("Executes when the current index becomes active")]
 	    public UnityEvent onHovered;
+	    [Tooltip("Executes if the menu selection key is pressed and the index is selectable")]
 	    public UnityEvent onSelected;
     }
     

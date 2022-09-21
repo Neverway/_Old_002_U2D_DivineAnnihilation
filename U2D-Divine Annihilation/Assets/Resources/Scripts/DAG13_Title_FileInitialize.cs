@@ -1,6 +1,6 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
 //
-// Purpose: 
+// Purpose: Handel the confirm or cancel options when deleting a file on the title screen
 // Applied to: 
 // Editor script: 
 // Notes: 
@@ -8,8 +8,6 @@
 //=============================================================================
 
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using System.IO;
 using TMPro;
 using UnityEngine;

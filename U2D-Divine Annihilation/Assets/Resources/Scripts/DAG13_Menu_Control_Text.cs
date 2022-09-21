@@ -1,5 +1,5 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-//
+// [G13]
 // Purpose: Allow button inputs to scroll through and interacting with a menu
 // Applied to: The root of a UI menu
 // Editor script: 
@@ -219,11 +219,18 @@ public class DAG13_Menu_Control_Text : MonoBehaviour
     [Serializable]
     public class TextOptions
     {
+	    
+	    [Tooltip("The string to display normally")]
 	    public string textNormal;
+	    [Tooltip("The string to display when it's index is selected (usually just the above value with an indicator like `>` in front of it)")]
 	    public string textSelected;
+	    [Tooltip("If true, the select success sound will play and onSelected will be executed")]
 	    public bool selectable = true;
+	    [Tooltip("The target that the string and color will be applied to (must have a text or TMP text component)")]
 	    public GameObject textObject;
+	    [Tooltip("Executes when the current index becomes active")]
 	    public UnityEvent onHovered;
+	    [Tooltip("Executes if the menu selection key is pressed and the index is selectable")]
 	    public UnityEvent onSelected;
     }
     
