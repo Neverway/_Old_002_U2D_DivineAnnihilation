@@ -39,7 +39,7 @@ public class NUP_DevConsole : MonoBehaviour
     
     // GAME SPECIFIC REFERENCES
     //=----------------------=
-    private DAG13_Player_Health playerHealth;
+    private DAG13_Entity_Health playerHealth;
 
 
     //=-----------------=
@@ -51,7 +51,7 @@ public class NUP_DevConsole : MonoBehaviour
 
 	    // GAME SPECIFIC REFERENCES
 	    //=----------------------=
-	    playerHealth = FindObjectOfType<DAG13_Player_Health>();
+	    playerHealth = FindObjectOfType<DAG13_Entity_Health>();
     }
 
     private void Update()

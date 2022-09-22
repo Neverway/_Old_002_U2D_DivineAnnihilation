@@ -3,57 +3,44 @@
 // Purpose: 
 // Applied to: 
 // Editor script: 
-// Notes: 
+// Notes: contains a user defined maximum value, a public function for
+// adding/subtracting the current value, a public function for returning the
+// current value, and a public unity event for when the current value is equal
+// to zero (the OnDeath() event)
 //
 //=============================================================================
 
-using System.Collections;
-using System.Collections.Generic;
-using Unity.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 
-public class DAG13_Player_Health : MonoBehaviour
+public class DAG13_Entity_Health : MonoBehaviour
 {
     //=-----------------=
     // Public Variables
     //=-----------------=
-    [SerializeField] private float maxHealth;
+    [SerializeField] private float maximumHealth;
+    [SerializeField] private bool allowNegativeHealth;
+    [SerializeField] private UnityEvent OnDeath;
+
 
     //=-----------------=
     // Private Variables
     //=-----------------=
-    [ReadOnly] [SerializeField] private float currentHealth;
-
+    private float currentHealth;
+    
+    
     //=-----------------=
     // Reference Variables
     //=-----------------=
 
+
     //=-----------------=
     // Mono Functions
     //=-----------------=
-    private void Start()
-    {
-	
-    }
-
-    private void Update()
-    {
-		
-    }
     
     //=-----------------=
     // Internal Functions
     //=-----------------=
-    private void KillPlayer()
-    {
-	    if (currentHealth == 0)
-	    {
-		    // Pause game
-		    // Create player actor on top layer (so they appear above the fade)
-		    // Fade death screen
-		    // Change to gameover screen
-	    }
-    }
     
     
     //=-----------------=
@@ -61,20 +48,24 @@ public class DAG13_Player_Health : MonoBehaviour
     //=-----------------=
     public void AddHealth(float _amount)
     {
-	    if (currentHealth + _amount > maxHealth)
+	    // Keep current health from going over the maximum
+	    if (currentHealth + _amount > maximumHealth)
 	    {
-		    currentHealth = maxHealth;
+		    currentHealth = maximumHealth;
 	    }
-	    else if (currentHealth + _amount < 0)
+	    // Keep current health from going below zero (if allowing negative health is disabled)
+	    else if (currentHealth + _amount < 0 && !allowNegativeHealth)
 	    {
 		    currentHealth = 0;
-		    KillPlayer();
+		    OnDeath.Invoke();
 	    }
+	    // No special cases were found, just apply the amount
 	    else
 	    {
 		    currentHealth += _amount;
 	    }
     }
+    
     public float GetCurrentHealth()
     {
 	    return currentHealth;
