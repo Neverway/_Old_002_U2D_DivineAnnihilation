@@ -3,58 +3,10 @@
   <component name="ChangeListManager">
     <list default="true" id="cdaaef34-0524-4a62-aef7-9ad4b53b2fa2" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.U2D-Divine Annihilation/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/ConsoleMessage.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/ConsoleMessage.prefab.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/Developer Console.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/Developer Console.prefab.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/NUP_DevConsole.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Packs/NUP DevConsole/NUP_DevConsole.cs.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/Scenes/C1S1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scenes/C1S1.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Menu_Control_Sprites.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Menu_Control_Sprites.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Menu_Control_Text.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Menu_Control_Text.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Player_Health.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Player_Health.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileErase.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileErase.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileInitialize.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileInitialize.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileOptions.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileOptions.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileSelect.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Title_FileSelect.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Interact.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Interact.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Level.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Level.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Room.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_Trigger_Warp_Room.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_PauseManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_PauseManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TextboxManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TextboxManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/DAG13_UI_TransitionManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour).meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_SaveProfile.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_SaveProfile.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_TextboxData.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Reference Classes (Non-MonoBehaviour)/DAG13_TextboxData.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_LoadSceneManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_LoadSceneManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_MenuManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_MenuManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_Persistent.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_Persistent.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SaveManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SaveManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SceneManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_SceneManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_Screenshot.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/System/DAG13_System_Screenshot.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Entity_Player.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/Entity_Player.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/Potential Utilties/Numeric_Range.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/Potential Utilties/Numeric_Range.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Scripts/UI_PlayerHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Scripts/UI_PlayerHealth.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -168,7 +120,7 @@
       <workItem from="1663743777650" duration="2709000" />
       <workItem from="1663751587520" duration="3200000" />
       <workItem from="1663843138560" duration="2300000" />
-      <workItem from="1663875152678" duration="10690000" />
+      <workItem from="1663875152678" duration="18477000" />
     </task>
     <servers />
   </component>

@@ -17,12 +17,15 @@ public class Entity_Player : MonoBehaviour
     // Public Variables
     //=-----------------=
     public Numeric_Range health;
-    public bool debugActivate;
+    public bool debugAddValue;
+    public bool debugSubtractValue;
+    public float debugValue;
 
 
     //=-----------------=
     // Private Variables
     //=-----------------=
+    public bool alive = true;
     
     
     //=-----------------=
@@ -35,24 +38,19 @@ public class Entity_Player : MonoBehaviour
     //=-----------------=
     private void Start()
     {
-		// This will be overwritten by the save manager, but this is a fail safe
+		// This will be overwritten by the save manager, this is a fail safe for setting the player's starting health
 		health.current = health.maximum;
     }
 
     private void Update()
     {
-	    if (debugActivate)
+	    if (debugAddValue) { health += debugValue; debugAddValue = false; }
+	    if (debugSubtractValue) { health -= debugValue; debugSubtractValue = false; }
+
+	    if (health.current <= 0 && alive)
 	    {
-		    print("Current: " + health.current);
-		    health.AddValue(5);
-		    print("Add five: " + health.current);
-		    health.AddValue(-5);
-		    print("Add negative five: " + health.current);
-		    health.SubtractValue(5);
-		    print("Subtract five: " + health.current);
-		    health.SubtractValue(-5);
-		    print("Subtract negative five: " + health.current);
-		    debugActivate = false;
+		    print("Player has perished!");
+		    alive = false;
 	    }
     }
     
@@ -64,6 +62,7 @@ public class Entity_Player : MonoBehaviour
 	    if (health.current < 0)
 	    {
 		    // Do death things
+		    print("Player has perished!");
 	    }
     }
     

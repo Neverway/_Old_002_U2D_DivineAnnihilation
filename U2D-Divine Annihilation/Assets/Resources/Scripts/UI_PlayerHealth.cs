@@ -1,8 +1,7 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
 // 
-// Purpose: 
-// Applied to: 
-// Editor script: 
+// Purpose: Display the player's health bar if the player is present in the scene
+// Applied to: The root of the UI health bar
 // Notes: 
 //
 //=============================================================================
@@ -40,14 +39,10 @@ public class UI_PlayerHealth : MonoBehaviour
 
     private void Update()
     { 
-	    if (player)
-	    {
-		    healthBar.fillAmount = player.health.current / player.health.maximum;
-	    }
-	    else
-	    {
-		    healthBar.enabled = false;
-	    }
+	    // Assign the player's current health to the health bar
+	    if (player) healthBar.fillAmount = player.health.current / player.health.maximum;
+	    // Hide the health bar since the player wasn't found
+	    else healthBar.enabled = false;
     }
     
     //=-----------------=
