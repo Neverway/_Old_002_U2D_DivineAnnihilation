@@ -536,7 +536,6 @@ GameObject:
   - component: {fileID: 449805553}
   - component: {fileID: 449805555}
   - component: {fileID: 449805554}
-  - component: {fileID: 449805556}
   m_Layer: 0
   m_Name: '[Splash]'
   m_TagString: Untagged
@@ -607,64 +606,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 449805552}
   m_CullTransparentMesh: 1
---- !u!114 &449805556
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 449805552}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2f63c1e67ecc7d9389fc1f69a7f92d12, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  selectedColor: {r: 1, g: 1, b: 1, a: 1}
-  unselectedColor: {r: 0.25, g: 0.25, b: 0.25, a: 1}
-  wrapAroundScrolling: 0
-  horizontalScrolling: 0
-  usingTextMeshPro: 1
-  textOption:
-  - textNormal: PRESS [ACTION]
-    textSelected: PRESS [ACTION]
-    selectable: 1
-    textObject: {fileID: 1612066237}
-    onHovered:
-      m_PersistentCalls:
-        m_Calls: []
-    onSelected:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 0}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: SetActive
-          m_Mode: 6
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 1
-          m_CallState: 2
-        - m_Target: {fileID: 449805552}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: SetActive
-          m_Mode: 6
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  onBack:
-    m_PersistentCalls:
-      m_Calls: []
-  scroll: {fileID: 0}
-  selectSuccess: {fileID: 0}
-  selectDenied: {fileID: 0}
 --- !u!1 &450131707
 GameObject:
   m_ObjectHideFlags: 0

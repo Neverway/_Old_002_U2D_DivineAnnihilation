@@ -31,6 +31,7 @@ public class Entity_Player : MonoBehaviour
     //=-----------------=
     // Reference Variables
     //=-----------------=
+    private DAG13_System_SceneManager sceneManager;
 
 
     //=-----------------=
@@ -38,6 +39,7 @@ public class Entity_Player : MonoBehaviour
     //=-----------------=
     private void Start()
     {
+	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
 		// This will be overwritten by the save manager, this is a fail safe for setting the player's starting health
 		health.current = health.maximum;
     }
@@ -50,6 +52,7 @@ public class Entity_Player : MonoBehaviour
 	    if (health.current <= 0 && alive)
 	    {
 		    print("Player has perished!");
+		    OnDeath();
 		    alive = false;
 	    }
     }
@@ -57,13 +60,16 @@ public class Entity_Player : MonoBehaviour
     //=-----------------=
     // Internal Functions
     //=-----------------=
-    public void OnDeath()
+    private void OnDeath()
     {
-	    if (health.current < 0)
-	    {
-		    // Do death things
-		    print("Player has perished!");
-	    }
+	    // Make sure player health is still zero
+	    if (!(health.current <= 0)) return;
+	    // Do death things //
+	    print("Player has perished!");
+	    // Confirm that the scene manager was found (if not, find it)
+	    if (!sceneManager) sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    // Load the game over scene
+	    sceneManager.LoadScene("GameOver", 0);
     }
     
     

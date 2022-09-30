@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Resources/Scenes/Loading.unity
     guid: a5ccfd61233c3054697ed99ef83e12dd
   - enabled: 1
-    path: Assets/Resources/Scenes/C1S1.unity
+    path: Assets/Resources/Scenes/Test_Overworld.unity
     guid: 795d2c6ad96ae9585b965341a3e2c1f5
+  - enabled: 1
+    path: Assets/Resources/Scenes/GameOver.unity
+    guid: 468319709fd29ad2f91e9bb31d26da80
   m_configObjects: {}

@@ -1,5 +1,8 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-// 
+//
+// Purpose:
+//          Contain a float that's clamped between a min & max and can be added
+//          and subtracted within that range
 // Requirements: 
 //          Value MUST be numeric
 //          Value MUST have a maximum value
