@@ -25,7 +25,7 @@ public class DAG13_Title_FileOptions : MonoBehaviour
     // Reference variables
     //=-----------------=
     private DAG13_System_SaveManager saveManager;
-    private DAG13_System_SceneManager sceneManager;
+    private System_SceneManager sceneManager;
     [SerializeField] private TMP_Text selectedFileTitle; // The component to show the currently selected file
 
 
@@ -35,7 +35,7 @@ public class DAG13_Title_FileOptions : MonoBehaviour
     private void Start()
     {
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
     }
 
     private void Update()

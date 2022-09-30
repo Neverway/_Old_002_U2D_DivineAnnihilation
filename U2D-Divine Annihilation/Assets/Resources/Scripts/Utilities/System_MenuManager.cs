@@ -1,14 +1,19 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-// [G13]
-// Purpose: Pause all entities & keep other menus from being opened when a menu is open
-// Applied to: The root of the SystemManager
+// 
+// Purpose:
+//			Run a Unity event for pausing entities if any "target menus" are open
+// Applied to:
+//			The persistent system manager
 // Notes: 
+//			Target menus are defined by adding the Menu_Pausing script, &
+//			the menu's respective scripts should reference Menu_Pausing to
+//			set it's "active" state to reflect if the menu is open
 //
 //=============================================================================
 
 using UnityEngine;
 
-public class DAG13_System_MenuManager : MonoBehaviour
+public class System_MenuManager : MonoBehaviour
 {
     //=-----------------=
     // Public variables

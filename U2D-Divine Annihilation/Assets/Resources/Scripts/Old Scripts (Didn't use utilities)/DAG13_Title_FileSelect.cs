@@ -26,7 +26,7 @@ public class DAG13_Title_FileSelect : MonoBehaviour
     // Reference variables
     //=-----------------=
     private DAG13_System_SaveManager saveManager;
-    private DAG13_System_SceneManager sceneManager;
+    private System_SceneManager sceneManager;
     [SerializeField] private GameObject fileOptionsScreen;
 
 
@@ -36,7 +36,7 @@ public class DAG13_Title_FileSelect : MonoBehaviour
     private void OnEnable()
     {
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
 	    dataPath = Application.persistentDataPath;
     }
     

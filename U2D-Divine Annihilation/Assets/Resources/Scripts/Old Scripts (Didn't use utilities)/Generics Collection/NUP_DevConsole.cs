@@ -35,11 +35,10 @@ public class NUP_DevConsole : MonoBehaviour
     //=-----------------=
     // Reference variables
     //=-----------------=
-    private DAG13_System_SceneManager sceneManager;
+    private System_SceneManager sceneManager;
     
     // GAME SPECIFIC REFERENCES
     //=----------------------=
-    private DAG13_Entity_Health playerHealth;
 
 
     //=-----------------=
@@ -47,11 +46,10 @@ public class NUP_DevConsole : MonoBehaviour
     //=-----------------=
     private void Start()
     {
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
 
 	    // GAME SPECIFIC REFERENCES
 	    //=----------------------=
-	    playerHealth = FindObjectOfType<DAG13_Entity_Health>();
     }
 
     private void Update()
@@ -268,7 +266,7 @@ public class NUP_DevConsole : MonoBehaviour
     
     private void loadScene(string _sceneName)
     {
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
 	    if (!sceneManager) { ConsolePrint("ERR: Scene manager could not be located", new Color(1, 0, 0, 1)); return; }
 	    sceneManager.LoadScene(_sceneName, 0f);
     }
@@ -286,12 +284,12 @@ public class NUP_DevConsole : MonoBehaviour
     
     private void AddHealth(string _health)
     {
-	    if (!playerHealth) { ConsolePrint("WAR: Player Health could not be located! Is the player character present in this scene?", new Color(1, 0.5f, 0, 1));  return; }
+	    //if (!playerHealth) { ConsolePrint("WAR: Player Health could not be located! Is the player character present in this scene?", new Color(1, 0.5f, 0, 1));  return; }
 	    var value = float.TryParse(_health, out var n);
 	    if (!value) { ConsolePrint("ERR: "+_health+" is not a float", new Color(1, 0, 0, 1)); return; }
 	    if (_health == "") { ConsolePrint("ERR: The parameter for <float> cannot be left blank", new Color(1, 0, 0, 1)); return; }
-	    playerHealth.AddHealth(float.Parse(_health));
-	    ConsolePrint("Current health: " + playerHealth.GetCurrentHealth());
+	    //playerHealth.AddHealth(float.Parse(_health));
+	    //ConsolePrint("Current health: " + playerHealth.GetCurrentHealth());
     }
     
     

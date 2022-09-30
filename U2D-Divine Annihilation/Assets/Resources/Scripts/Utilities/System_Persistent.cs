@@ -1,14 +1,17 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-// [G13]
-// Purpose: Keep the SystemManager from being destroyed when changing scenes
-// Applied to: The root of the SystemManager
+// 
+// Purpose:
+//          Keep the game object this script is attached to from being
+//          destroyed when changing scenes
+// Applied to:
+//			The root of any game object that should persist across scenes
 // Notes: 
 //
 //=============================================================================
 
 using UnityEngine;
 
-public class DAG13_System_Persistent : MonoBehaviour
+public class System_Persistent : MonoBehaviour
 {
 	//=-----------------=
 	// Public variables
@@ -23,7 +26,7 @@ public class DAG13_System_Persistent : MonoBehaviour
     //=-----------------=
     // Reference variables
     //=-----------------=
-    private static DAG13_System_Persistent instance;
+    private static System_Persistent instance;
 
 
     //=-----------------=

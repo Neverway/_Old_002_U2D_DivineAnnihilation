@@ -27,7 +27,7 @@ public class GameOver_Functions : MonoBehaviour
     //=-----------------=
     // Reference Variables
     //=-----------------=
-    private DAG13_System_SceneManager sceneManager;
+    private System_SceneManager sceneManager;
 
 
     //=-----------------=
@@ -35,7 +35,7 @@ public class GameOver_Functions : MonoBehaviour
     //=-----------------=
     private void Start()
     {
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
     }
 
     private void Update()
@@ -59,7 +59,7 @@ public class GameOver_Functions : MonoBehaviour
     public void GiveUp()
     {
 	    // Confirm that the scene manager was found (if not, find it)
-	    if (!sceneManager) sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    if (!sceneManager) sceneManager = FindObjectOfType<System_SceneManager>();
 	    // Load the title scene
 	    sceneManager.LoadScene("Title", 0);
     }

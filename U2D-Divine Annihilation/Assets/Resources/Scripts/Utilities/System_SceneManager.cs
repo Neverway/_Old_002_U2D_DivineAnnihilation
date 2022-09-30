@@ -1,9 +1,12 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-// [G13]
-// Purpose: Asynchronously load a target scene and unload the current scene
-// Applied to: The root of the SystemManager
-// Notes: _DelayBeforeLoad is used for a buffer in case their is some transition
-//       animation that should play before switching to the loading screen
+// 
+// Purpose:
+//          Asynchronously load a target scene and unload the current scene
+// Applied to:
+//			The persistent system manager
+// Notes:
+//          _DelayBeforeLoad is used for a buffer in-case there is some transition
+//          animation that should play before switching to the loading screen
 //
 //=============================================================================
 
@@ -11,13 +14,11 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class DAG13_System_SceneManager : MonoBehaviour
+public class System_SceneManager : MonoBehaviour
 {
     //=-----------------=
     // Public variables
     //=-----------------=
-    // Not sure if this variable is in use, so commenting it out for now
-    // [SerializeField] private string sceneID;
 
     //=-----------------=
     // Private variables

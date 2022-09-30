@@ -1,8 +1,11 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
-// [G13]
-// Purpose: Display loading bar progress until a target scene is fully loaded
-// Applied to: Local system manager object on the loading screen scene
-// Notes: The target "LoadingSceneID" is set by DAG13_System_SceneManager
+// 
+// Purpose:
+//			Display loading bar progress until a target scene is fully loaded
+// Applied to:
+//			The local system manager on the loading scene
+// Notes:
+//			The target "LoadingSceneID" is set by System_SceneLoader
 //
 //=============================================================================
 
@@ -11,7 +14,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class DAG13_System_LoadSceneManager : MonoBehaviour
+public class System_Loading : MonoBehaviour
 {
     //=-----------------=
     // Public variables

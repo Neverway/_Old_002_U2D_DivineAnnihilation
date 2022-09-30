@@ -31,7 +31,7 @@ public class Entity_Player : MonoBehaviour
     //=-----------------=
     // Reference Variables
     //=-----------------=
-    private DAG13_System_SceneManager sceneManager;
+    private System_SceneManager sceneManager;
 
 
     //=-----------------=
@@ -39,7 +39,7 @@ public class Entity_Player : MonoBehaviour
     //=-----------------=
     private void Start()
     {
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
 		// This will be overwritten by the save manager, this is a fail safe for setting the player's starting health
 		health.current = health.maximum;
     }
@@ -67,7 +67,7 @@ public class Entity_Player : MonoBehaviour
 	    // Do death things //
 	    print("Player has perished!");
 	    // Confirm that the scene manager was found (if not, find it)
-	    if (!sceneManager) sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    if (!sceneManager) sceneManager = FindObjectOfType<System_SceneManager>();
 	    // Load the game over scene
 	    sceneManager.LoadScene("GameOver", 0);
     }

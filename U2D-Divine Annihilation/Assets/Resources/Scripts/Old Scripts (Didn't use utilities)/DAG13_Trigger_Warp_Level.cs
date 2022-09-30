@@ -29,7 +29,7 @@ public class DAG13_Trigger_Warp_Level : MonoBehaviour
     // Reference variables
     //=-----------------=
     private DAG13_UI_TransitionManager transitionManager;
-    private DAG13_System_SceneManager sceneManager;
+    private System_SceneManager sceneManager;
     private DAG13_System_SaveManager saveManager;
 
 
@@ -39,7 +39,7 @@ public class DAG13_Trigger_Warp_Level : MonoBehaviour
     private void Start()
     {
 	    transitionManager = FindObjectOfType<DAG13_UI_TransitionManager>();
-	    sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    sceneManager = FindObjectOfType<System_SceneManager>();
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
     }
 
@@ -48,7 +48,7 @@ public class DAG13_Trigger_Warp_Level : MonoBehaviour
 	    if (!other.CompareTag("Player")) return;
 	    
 	    // Find this bastard again in case it failed to find it the first time
-	    if (!sceneManager) sceneManager = FindObjectOfType<DAG13_System_SceneManager>();
+	    if (!sceneManager) sceneManager = FindObjectOfType<System_SceneManager>();
 
 	    // Save the exit position
 	    PlayerPrefs.SetFloat("savePositionX", exitPosition.x);
