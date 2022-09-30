@@ -25,7 +25,7 @@ public class DAG13_UI_PauseManager : MonoBehaviour
     // Reference variables
     //=-----------------=
     private NUPInput input;
-    private System_MenuManager menuManager;
+    private System_MenuManagerold menuManager;
     private System_SceneManager sceneManager;
 
 
@@ -35,7 +35,7 @@ public class DAG13_UI_PauseManager : MonoBehaviour
     private void Start()
     {
 	    input = FindObjectOfType<NUPInput>();
-	    menuManager = FindObjectOfType<System_MenuManager>();
+	    menuManager = FindObjectOfType<System_MenuManagerold>();
 	    sceneManager = FindObjectOfType<System_SceneManager>();
     }
 

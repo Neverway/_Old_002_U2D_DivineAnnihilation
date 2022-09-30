@@ -18,21 +18,18 @@ public class System_MenuManager : MonoBehaviour
     //=-----------------=
     // Public variables
     //=-----------------=
-    public bool externalPause; // Used by the Player Health script to pause entities on death 
 
 
     //=-----------------=
     // Private variables
     //=-----------------=
-    public bool entitiesPaused; // Entities reference this to see if they can move
+    public bool menusOpen;
 
 
     //=-----------------=
     // Reference variables
     //=-----------------=
-    private NUPTopdownController playerCharacter; // Player reference for stopping movement when entities are paused
-    private DAG13_UI_TextboxManager textboxManager; // Textbox reference for checking if it's open
-    private DAG13_UI_PauseManager pauseManager; // Pause menu reference for checking if it's open
+    private Menu_Pausing[] menus;
 
 
     //=-----------------=
@@ -40,51 +37,28 @@ public class System_MenuManager : MonoBehaviour
     //=-----------------=
     private void Awake()
     {
-	    textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();
-	    pauseManager = FindObjectOfType<DAG13_UI_PauseManager>();
-	    playerCharacter = FindObjectOfType<NUPTopdownController>();
+        // Clear the array of menus
+        menus = null;
+        // Add all menu objects
+        menus = FindObjectsOfType<Menu_Pausing>();
     }
 
     private void Update()
     {
-	    // Set entitiesPaused = IsMenuOpen
-	    if (IsMenuOpen()) PauseEntities();
-	    else UnPauseEntities();
-	    
-	    // Continue to look for unassigned components
-	    if (!textboxManager) textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();
-	    if (!pauseManager) pauseManager = FindObjectOfType<DAG13_UI_PauseManager>();
-	    if (!playerCharacter) playerCharacter = FindObjectOfType<NUPTopdownController>();
+        menusOpen = PausingMenusOpen();
     }
     
     
     //=-----------------=
     // Internal Functions
     //=-----------------=
-    private bool IsMenuOpen()
+    private bool PausingMenusOpen()
     {
-	    // Check if any menu is active (first half checks if the menu exists, second half checks if it's open)
-	    return textboxManager && textboxManager.active || pauseManager && pauseManager.active || externalPause;
-    }
-
-    private void PauseEntities()
-    {
-	    // Keep the function from firing more than once
-	    if (entitiesPaused) return;
-	    entitiesPaused = true;
-	    
-	    // Pause player movement
-	    playerCharacter.SetNewMovement(0,0,0);
-    }
-
-    private void UnPauseEntities()
-    {
-	    // Keep the function from firing more than once
-	    if (!entitiesPaused) return;
-	    entitiesPaused = false;
-	    
-	    // UnPause player movement
-	    playerCharacter.ResetMovement();
+        // Define a return value "result" that defaults to false
+        var result = false;
+        // If any menu is active, set result to true (else result will remain false)
+        foreach (var menu in menus) if (menu.active) result = true;
+        return result;
     }
 
 
