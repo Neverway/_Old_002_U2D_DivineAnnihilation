@@ -33,6 +33,7 @@ public class DAG13_Title_FileErase : MonoBehaviour
     //=-----------------=
     private void Start()
     {
+	    Debug.LogWarning("The depreciated script "+name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
     }
 

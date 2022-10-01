@@ -19,8 +19,8 @@ public class DAG13_System_SaveManager : MonoBehaviour
     //=-----------------=
     [ReadOnly]
     [Range(0, 3)] public int currentFile;
-
     public bool LoadingSavedPosition;
+    public string startingSaveScene;
 
 
     //=-----------------=
@@ -43,6 +43,7 @@ public class DAG13_System_SaveManager : MonoBehaviour
     //=-----------------=
     private void Awake()
     {
+	    Debug.LogWarning("The depreciated script "+GetType().Name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    dataPath = Application.persistentDataPath;
 	    input = FindObjectOfType<NUPInput>();
 	    
@@ -91,8 +92,8 @@ public class DAG13_System_SaveManager : MonoBehaviour
 	    activeSaveFile.health = 100f;
 	    activeSaveFile.level = 0;
 	    activeSaveFile.gold = 0;
-	    
-	    activeSaveFile.saveScene = "Test_Overworld";
+
+	    activeSaveFile.saveScene = startingSaveScene;
 	    activeSaveFile.saveChapter = "1 - Beginning";
 	    activeSaveFile.savePositionX = 0f;
 	    activeSaveFile.savePositionY = 0f;

@@ -35,6 +35,7 @@ public class DAG13_Title_FileSelect : MonoBehaviour
     //=-----------------=
     private void OnEnable()
     {
+	    Debug.LogWarning("The depreciated script "+GetType().Name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
 	    sceneManager = FindObjectOfType<System_SceneManager>();
 	    dataPath = Application.persistentDataPath;

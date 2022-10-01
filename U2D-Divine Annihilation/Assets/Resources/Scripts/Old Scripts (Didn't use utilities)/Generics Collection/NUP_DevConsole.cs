@@ -46,6 +46,7 @@ public class NUP_DevConsole : MonoBehaviour
     //=-----------------=
     private void Start()
     {
+	    Debug.LogWarning("PLEASE UPDATE ME, I AM GARBAGE!");
 	    sceneManager = FindObjectOfType<System_SceneManager>();
 
 	    // GAME SPECIFIC REFERENCES

@@ -39,6 +39,7 @@ public class DAG13_Title_FileInitialize : MonoBehaviour
     //=-----------------=
     private void Start()
     {
+	    Debug.LogWarning("The depreciated script "+name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    dataPath = Application.persistentDataPath;
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
 	    menuControlText = gameObject.GetComponent<DAG13_Menu_Control_Text>();

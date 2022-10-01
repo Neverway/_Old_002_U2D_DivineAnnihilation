@@ -51,6 +51,7 @@ public class DAG13_Trigger_Interact : MonoBehaviour
     //=-----------------=
     private void Start()
     {
+	    Debug.LogWarning("The depreciated script "+GetType().Name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    // Find references
 	    input = FindObjectOfType<NUPInput>();
 	    textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();

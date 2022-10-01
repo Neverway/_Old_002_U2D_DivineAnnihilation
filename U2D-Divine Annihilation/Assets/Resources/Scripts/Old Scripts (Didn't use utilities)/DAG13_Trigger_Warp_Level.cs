@@ -38,6 +38,7 @@ public class DAG13_Trigger_Warp_Level : MonoBehaviour
     //=-----------------=
     private void Start()
     {
+	    Debug.LogWarning("The depreciated script "+GetType().Name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    transitionManager = FindObjectOfType<DAG13_UI_TransitionManager>();
 	    sceneManager = FindObjectOfType<System_SceneManager>();
 	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();

@@ -7758,8 +7758,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a10a029013db02e72a2cbcf3e12de2f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  exitPosition: {x: 6, y: 8}
-  sceneID: C1S1
+  exitPosition: {x: 38, y: -22}
+  sceneID: Test_Overworld_1
 --- !u!61 &1412336940
 BoxCollider2D:
   m_ObjectHideFlags: 0

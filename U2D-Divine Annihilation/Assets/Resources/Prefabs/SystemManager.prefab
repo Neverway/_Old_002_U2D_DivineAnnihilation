@@ -269,6 +269,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentFile: 0
   LoadingSavedPosition: 0
+  startingSaveScene: Test_Overworld_0
   activeSaveFile:
     profileName: 
     health: 0
@@ -317,7 +318,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 053f85041af50957a92139d4f808fc89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  entitiesPaused: 0
+  menusOpen: 0
 --- !u!114 &3226062852709234835
 MonoBehaviour:
   m_ObjectHideFlags: 0
