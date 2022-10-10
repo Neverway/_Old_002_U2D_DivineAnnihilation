@@ -34,6 +34,7 @@ public class DAG13_UI_TextboxManager : MonoBehaviour
     // Reference variables
     //=-----------------=
     private NUPInput input;
+    private Menu_Pausing menuPausing;
     [SerializeField] private TMP_Text nameField;
     [SerializeField] private Image portraitField;
     [SerializeField] private TMP_Text diaTextField;
@@ -47,6 +48,7 @@ public class DAG13_UI_TextboxManager : MonoBehaviour
     private void Start()
     {
         input = FindObjectOfType<NUPInput>();
+        menuPausing = GetComponent<Menu_Pausing>();
     }
     
     private IEnumerator TypePrint(string _text, TMP_Text _output)
@@ -101,6 +103,8 @@ public class DAG13_UI_TextboxManager : MonoBehaviour
     
     private void Update()
     {
+        menuPausing.active = active;
+        
         if (!input.GetKeyDown("Interact") || active == false) return;
         if (currentText == currentLine.textContent)
             NextLine();

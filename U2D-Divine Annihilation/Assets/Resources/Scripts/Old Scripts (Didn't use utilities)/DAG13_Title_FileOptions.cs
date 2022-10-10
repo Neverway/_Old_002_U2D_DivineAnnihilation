@@ -59,7 +59,7 @@ public class DAG13_Title_FileOptions : MonoBehaviour
 	    // Load the currently selected file
 	    saveManager.LoadFile(saveManager.currentFile);
 	    
-	    // Load the files saved scene
+	    // Load the file's saved scene
 	    sceneManager.LoadScene(saveManager.activeSaveFile.saveScene, 0f);
     }
 }

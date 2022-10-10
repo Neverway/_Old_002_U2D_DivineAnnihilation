@@ -3361,10 +3361,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: SystemManager
       objectReference: {fileID: 0}
-    - target: {fileID: 5044967898798692584, guid: d13df82cabbce6d67922cd85e740b95e, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5044967898798692591, guid: d13df82cabbce6d67922cd85e740b95e, type: 3}
       propertyPath: m_RootOrder
       value: 2

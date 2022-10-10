@@ -44,6 +44,7 @@ public class DAG13_Trigger_Interact : MonoBehaviour
     //=-----------------=
     private NUPInput input;
     private DAG13_UI_TextboxManager textboxManager;
+    private System_MenuManager menuManager;
 
 
     //=-----------------=
@@ -55,6 +56,7 @@ public class DAG13_Trigger_Interact : MonoBehaviour
 	    // Find references
 	    input = FindObjectOfType<NUPInput>();
 	    textboxManager = FindObjectOfType<DAG13_UI_TextboxManager>();
+	    menuManager = FindObjectOfType<System_MenuManager>();
     }
 
     private IEnumerator ActivationDelay()
@@ -70,7 +72,7 @@ public class DAG13_Trigger_Interact : MonoBehaviour
 	    if (!inTrigger || textboxManager.active || activated) return;
 	    
 	    // Triggered via activation
-	    if (input.GetKeyDown("Interact") && !eventTrigger)
+	    if (input.GetKeyDown("Interact") && !eventTrigger && !menuManager.menusOpen)
 	    {
 		    TransmitDataToTextboxManager();
 	    }

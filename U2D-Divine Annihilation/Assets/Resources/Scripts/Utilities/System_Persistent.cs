@@ -16,7 +16,7 @@ public class System_Persistent : MonoBehaviour
 	//=-----------------=
 	// Public variables
 	//=-----------------=
-
+	
 
 	//=-----------------=
 	// Private variables

@@ -1,16 +1,15 @@
 //=========== Written by Arthur W. Sheldon AKA Lizband_UCC ====================
 // 
-// Purpose: 
+// Purpose:
+//			Give functionality to the "Try Again" & "Give Up" options on the
+//			game over scene
 // Applied to: 
-// Editor script: 
+//			The root of the game over UI element
 // Notes: 
 //
 //=============================================================================
 
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class GameOver_Functions : MonoBehaviour
 {
@@ -28,6 +27,7 @@ public class GameOver_Functions : MonoBehaviour
     // Reference Variables
     //=-----------------=
     private System_SceneManager sceneManager;
+    private DAG13_System_SaveManager saveManager;
 
 
     //=-----------------=
@@ -36,11 +36,7 @@ public class GameOver_Functions : MonoBehaviour
     private void Start()
     {
 	    sceneManager = FindObjectOfType<System_SceneManager>();
-    }
-
-    private void Update()
-    {
-	
+	    saveManager = FindObjectOfType<DAG13_System_SaveManager>();
     }
     
     //=-----------------=
@@ -53,7 +49,10 @@ public class GameOver_Functions : MonoBehaviour
     //=-----------------=
     public void TryAgain()
     {
-	    
+	    // Reload the last save for the current file
+	    saveManager.LoadFile(saveManager.currentFile);
+	    // Load the file's saved scene
+	    sceneManager.LoadScene(saveManager.activeSaveFile.saveScene, 0f);
     }
     
     public void GiveUp()

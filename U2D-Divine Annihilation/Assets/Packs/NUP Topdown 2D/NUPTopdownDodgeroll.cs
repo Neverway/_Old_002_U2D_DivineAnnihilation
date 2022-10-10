@@ -72,7 +72,7 @@ public class NUPTopdownDodgeroll : MonoBehaviour
     private void Update()
     {
         // Roll
-        if (!input.GetKeyDown("Action") || dodgeMovement.x != 0 || dodgeMovement.y != 0 || dodgeCooldown) return;
+        if (!input.GetKeyDown("Action") || dodgeMovement.x != 0 || dodgeMovement.y != 0 || dodgeCooldown || !topdownController.canMove) return;
         if((Time.time - BLastTapTime) < tapSpeed)
         { 
             StartCoroutine(DodgeRoll());

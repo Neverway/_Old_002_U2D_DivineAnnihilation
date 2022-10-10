@@ -25,6 +25,7 @@ public class DAG13_UI_PauseManager : MonoBehaviour
     // Reference variables
     //=-----------------=
     private NUPInput input;
+    private Menu_Pausing menuPausing;
     private System_MenuManager menuManager;
     private System_SceneManager sceneManager;
 
@@ -36,12 +37,15 @@ public class DAG13_UI_PauseManager : MonoBehaviour
     {
 	    Debug.LogWarning("The depreciated script "+GetType().Name+" on "+gameObject.name+" is currently in use. Please replace with the newer system");
 	    input = FindObjectOfType<NUPInput>();
+	    menuPausing = GetComponent<Menu_Pausing>();
 	    menuManager = FindObjectOfType<System_MenuManager>();
 	    sceneManager = FindObjectOfType<System_SceneManager>();
     }
 
     private void Update()
     {
+	    menuPausing.active = active;
+	    
 	    // Open the pause screen
 	    if (input.GetKeyDown("Start") && !active && !menuManager.menusOpen)
 	    {
